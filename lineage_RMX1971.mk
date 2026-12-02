@@ -7,7 +7,7 @@
 # Inherit some common LunarisAOSP stuff
 TARGET_BOOT_ANIMATION_RES := 1080
 TARGET_DISABLE_MATLOG := true
-TARGET_ENABLE_BLUR := false
+TARGET_LOW_END_BLUR := true
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
 # Inherit from RMX1971 device
@@ -17,6 +17,7 @@ $(call inherit-product, $(LOCAL_PATH)/device.mk)
 WITH_BCR := true
 USE_REALITY_ENGINE := true
 TARGET_OPTIMIZED_DEXOPT := true
+SURFACE_FLINGER_BOOST := true
 
 PRODUCT_BRAND := realme
 PRODUCT_DEVICE := RMX1971
