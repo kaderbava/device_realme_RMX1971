@@ -489,3 +489,7 @@ firmware_directories /mnt/vendor/persist/ /vendor/firmware_mnt/image/
 /sys/devices/platform/soc/soc:fpc_fpc1020*			irq_enable		0700  system system
 /sys/devices/platform/soc/soc:fpc_fpc1020*			wakelock_enable		0700  system system
 /sys/devices/platform/soc/soc:fpc_fpc1020*			regulator_enable		0700  system system
+
+# Torch control
+/sys/devices/platform/soc/c440000.qcom,spmi/spmi-0/spmi0-03/c440000.qcom,spmi:qcom,pm660l@3:qcom,leds@d300/leds/led:switch_0 brightness 0660 cameraserver camera
+/sys/devices/platform/soc/c440000.qcom,spmi/spmi-0/spmi0-03/c440000.qcom,spmi:qcom,pm660l@3:qcom,leds@d300/leds/led:torch_0 brightness 0660 cameraserver camera
