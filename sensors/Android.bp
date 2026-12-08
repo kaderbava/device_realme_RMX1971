@@ -15,7 +15,7 @@
 
 cc_binary {
     name: "android.hardware.sensors@2.0-service.multihal.RMX1971",
-    stem: "android.hardware.sensors@2.0-service.multihal",
+    overrides: ["android.hardware.sensors@2.0-service.multihal"],
     defaults: [
         "hidl_defaults",
     ],
@@ -26,8 +26,8 @@ cc_binary {
         "HalProxyCallback.cpp",
         "service.cpp",
     ],
-    init_rc: ["android.hardware.sensors@2.0-service-multihal.rc"],
-    vintf_fragments: ["android.hardware.sensors@2.0-multihal.xml"],
+    init_rc: ["android.hardware.sensors@2.0-service-multihal.RMX1971.rc"],
+    vintf_fragments: ["android.hardware.sensors@2.0-multihal.RMX1971.xml"],
     header_libs: [
         "android.hardware.sensors@2.X-multihal.header",
         "android.hardware.sensors@2.X-shared-utils",
